@@ -26,15 +26,18 @@
 diagrams/                      三张 .excalidraw 图
 docs/excalidraw-usage.md       使用 Excalidraw 插件画图的经验
 vendor/excalidraw-plugin/      ZCode 官方 Excalidraw 插件 0.3.4 安装包的副本
+vendor/design-plugin/          ZCode 官方 Design 插件 0.8.0 安装包的副本
 ```
 
 ## 关于 vendor 里的插件
 
-`vendor/excalidraw-plugin/0.3.4` 是 **ZCode 官方 Excalidraw 插件** 的安装包副本，**不是本仓库作者的作品**。
+`vendor/` 下的两个目录是 **ZCode 官方插件** 的安装包副本，**不是本仓库作者的作品**。放进来是为了让读者能对照插件的实际行为理解上面的图和经验文档。
 
-- 来源：ZCode 官方插件市场，版本 0.3.4。
-- 许可：MIT，版权归 ZCode；版权声明、许可全文和第三方声明都在包内原样保留（`LICENSE`、`licenses/`、`dist/THIRD_PARTY_NOTICES.txt`）。
-- 内容：一份技能说明（`skills/`）、一个已打包的 MCP 服务（`dist/server.mjs`）、画板界面和字体。这是编译后的安装包，不含源码。
-- 放在这里的目的：让读者能对照插件的实际行为理解 [使用经验](docs/excalidraw-usage.md) 里提到的规则。
+**要使用这些插件，请从 ZCode 的官方插件市场安装**，以便获得更新。这里的是某个版本的快照，不会跟进官方更新，也不保证能脱离 ZCode 单独运行。
 
-**要使用这个插件，请从 ZCode 的官方插件市场安装**，以便获得更新。这里的是某个版本的快照，不会跟进官方更新，也不保证能脱离 ZCode 单独运行。
+| 目录 | 许可 | 版权 | 内容 |
+|---|---|---|---|
+| `vendor/excalidraw-plugin/0.3.4` | MIT | ZCode | 技能说明、已打包的 MCP 服务、画板界面和字体（编译后的安装包，不含源码） |
+| `vendor/design-plugin/0.8.0` | Apache-2.0 | Z.ai | 设计技能及其自带的设计骨架、设计系统、工艺指南和检查脚本 |
+
+两个包都是原样复制，版权声明、许可全文和第三方声明都在包内（各包的 `LICENSE*`、`NOTICE*`、`licenses/` 目录）。
